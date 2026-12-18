@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 360">
+  <defs>
+    <clipPath id="shield"><path d="M160 8C104 8 58 22 18 43v178c0 73 47 112 142 131 95-19 142-58 142-131V43C262 22 216 8 160 8z"/></clipPath>
+  </defs>
+  <g clip-path="url(#shield)">
+    <rect width="320" height="360" fill="#a52128"/>
+    <rect x="0" y="0" width="320" height="360" fill="#fff" opacity=".92"/>
+    <rect x="0" y="0" width="320" height="360" fill="#a52128"/>
+    <text x="160" y="32" fill="#fff" font-family="Georgia,serif" font-size="19" font-weight="700" text-anchor="middle">Escuela Técnica N° 35 D.E. 18</text>
+    <text x="160" y="53" fill="#fff" font-family="Georgia,serif" font-size="17" font-weight="700" text-anchor="middle">Ing. Eduardo Latzina</text>
+
+    <g fill="none" stroke="#f4c744" stroke-width="7">
+      <path d="M79 196v-20l-13-5 7-17-11-10 13-15-7-14 18-10 1-16 18-3 7-15 17 3 12-12 13 10 17-8 9 15 18-2 4 16 17 4-3 17 14 10-8 16 10 14-13 12 5 16-16 8 1 17-18 4-5 17-17-1-10 14-14-7-15 10-12-12-17 3-7-15-18-1z"/>
+      <circle cx="160" cy="151" r="73"/>
+    </g>
+
+    <g>
+      <path d="M94 139c55-13 112-11 178-1l-16 27H91z" fill="#0f1728" stroke="#f5f5f5" stroke-width="3"/>
+      <path d="M96 139l48 12 7 26H91z" fill="#17233a"/>
+      <path d="M63 162l41-19v27l-41 1z" fill="#18243a" stroke="#f5f5f5" stroke-width="3"/>
+    </g>
+
+    <g>
+      <path d="M151 232l9-113 9 113z" fill="#16354d" stroke="#efe9d4" stroke-width="2"/>
+      <path d="M151 232l-12 41 21-13 21 13-12-41z" fill="#9b1b22" stroke="#efe9d4" stroke-width="2"/>
+      <g fill="#efe9d4"><circle cx="160" cy="138" r="5"/><circle cx="160" cy="126" r="5"/><circle cx="160" cy="114" r="5"/><circle cx="160" cy="102" r="5"/></g>
+    </g>
+
+    <path d="M127 181c0-20 11-30 22-30 12 0 24 10 24 30l-23 7z" fill="#f4c744"/>
+    <path d="M145 209c-2-10 5-18 13-18 9 0 16 8 13 18l-13 5z" fill="#f4c744"/>
+
+    <g fill="#fff">
+      <path d="M43 300c32 12 72 16 117 16s85-4 117-16v17c-31 13-70 19-117 19s-86-6-117-19z"/>
+    </g>
+    <g fill="#18243a">
+      <path d="M43 292c33 14 72 18 117 18s84-4 117-18v13c-32 13-71 20-117 20s-85-7-117-20z"/>
+      <path d="M43 282c34 12 72 17 117 17s83-5 117-17v11c-33 12-72 17-117 17s-84-5-117-17z"/>
+    </g>
+    <text x="160" y="341" fill="#fff" font-family="Georgia,serif" font-size="15" font-weight="700" text-anchor="middle">Automotores · Computación</text>
+  </g>
+  <path d="M160 8C104 8 58 22 18 43v178c0 73 47 112 142 131 95-19 142-58 142-131V43C262 22 216 8 160 8z" fill="none" stroke="#8e1d23" stroke-width="8"/>
+</svg>

@@ -1,0 +1,8 @@
+# Dependencias y caché
+node_modules/
+
+# Archivos locales de ejecución
+*.log
+
+# Configuración local de VS Code
+.vscode/

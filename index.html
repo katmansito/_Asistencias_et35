@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="es">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Tomar asistencia | ET35</title>
+    <link rel="icon" type="image/svg+xml" href="escudo-et35.svg">
+    <link rel="shortcut icon" href="escudo-et35.svg">
+    <link rel="stylesheet" href="style.css?v=7">
+</head>
+
+<body>
+    <header class="school-header">
+        <div class="header-inner">
+            <div class="school-mark" aria-label="Escuela Técnica N° 35">
+                <img src="escudo-et35.svg" alt="Escudo de la Escuela Técnica N° 35">
+            </div>
+            <div class="school-name">
+                <p>Escuela Técnica N° 35 D.E. 18</p>
+                <h1>Ing. Eduardo Latzina</h1>
+                <span>Registro digital de asistencia</span>
+            </div>
+        </div>
+    </header>
+    <main>
+        <nav aria-label="Secciones">
+            <a class="nav-link on" href="index.html"><span>01</span>Tomar asistencia</a>
+            <a class="nav-link" href="resumen.html"><span>02</span>Resumen</a>
+            <a class="nav-link" href="alumnos.html"><span>03</span>Alumnos</a>
+            <a class="nav-link" href="config.html"><span>04</span>Configuración</a>
+        </nav>
+        <section id="tomar" class="tab box">
+            <h3>Tomar asistencia</h3>
+            <div class="row">
+                <div class="field">
+                    <label for="curso">Curso</label>
+                    <select id="curso"></select>
+                </div>
+                <div class="field">
+                    <label for="fecha">Fecha</label>
+                    <input id="fecha" type="date">
+                </div>
+            </div>
+            <p class="small">Todos empiezan como Presentes. Para T (tarde) o R (retiro), completá la hora del evento antes de guardar.</p>
+            <div id="lista"></div>
+            <button type="button" class="primary" id="guardar">Guardar asistencia</button>
+            <button type="button" id="todos">Todos presentes</button>
+            <p id="mensaje" class="small"></p>
+        </section>
+    </main>
+    <script src="script.js?v=5"></script>
+</body>
+
+</html>

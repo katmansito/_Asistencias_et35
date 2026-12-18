@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="es">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Resumen | ET35</title>
+    <link rel="icon" type="image/svg+xml" href="escudo-et35.svg">
+    <link rel="stylesheet" href="style.css?v=8">
+</head>
+<body>
+    <header class="school-header"><div class="header-inner">
+        <div class="school-mark" aria-label="Escuela Técnica N° 35"><img src="escudo-et35.svg" alt="Escudo de la Escuela Técnica N° 35"></div>
+        <div class="school-name"><p>Escuela Técnica N° 35 D.E. 18</p><h1>Ing. Eduardo Latzina</h1><span>Registro digital de asistencia</span></div>
+    </div></header>
+    <main>
+        <nav aria-label="Secciones">
+            <a class="nav-link" href="index.html"><span>01</span>Tomar asistencia</a>
+            <a class="nav-link on" href="resumen.html"><span>02</span>Resumen</a>
+            <a class="nav-link" href="alumnos.html"><span>03</span>Alumnos</a>
+            <a class="nav-link" href="config.html"><span>04</span>Configuración</a>
+        </nav>
+        <section id="resumen" class="tab box">
+            <h3>Resumen de inasistencias</h3>
+            <p class="summary-intro">Consultá las inasistencias y los horarios de retiro registrados.</p>
+            <div class="summary-filters">
+                <div class="field"><label for="filtroCurso">Curso</label><select id="filtroCurso"></select></div>
+                <div class="field"><label for="periodo">Período</label><select id="periodo"><option value="anio">Año completo</option><option value="b1">1° bimestre</option><option value="b2">2° bimestre</option><option value="b3">3° bimestre</option><option value="b4">4° bimestre</option></select></div>
+            </div>
+            <div id="tabla"></div>
+        </section>
+    </main>
+    <script src="script.js?v=8"></script>
+</body>
+</html>

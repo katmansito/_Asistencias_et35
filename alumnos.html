@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="es">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Alumnos | ET35</title>
+    <link rel="icon" type="image/svg+xml" href="escudo-et35.svg">
+    <link rel="stylesheet" href="style.css?v=7">
+</head>
+<body>
+    <header class="school-header"><div class="header-inner">
+        <div class="school-mark" aria-label="Escuela Técnica N° 35"><img src="escudo-et35.svg" alt="Escudo de la Escuela Técnica N° 35"></div>
+        <div class="school-name"><p>Escuela Técnica N° 35 D.E. 18</p><h1>Ing. Eduardo Latzina</h1><span>Registro digital de asistencia</span></div>
+    </div></header>
+    <main>
+        <nav aria-label="Secciones">
+            <a class="nav-link" href="index.html"><span>01</span>Tomar asistencia</a>
+            <a class="nav-link" href="resumen.html"><span>02</span>Resumen</a>
+            <a class="nav-link on" href="alumnos.html"><span>03</span>Alumnos</a>
+            <a class="nav-link" href="config.html"><span>04</span>Configuración</a>
+        </nav>
+        <section id="alumnos" class="tab box">
+            <h3>Alumnos</h3>
+            <p class="small">Se solicitará una contraseña para agregar o eliminar alumnos.</p>
+            <div class="row">
+                <div class="field"><label for="nombre">Nombre y apellido</label><input id="nombre" placeholder="Nombre del alumno"></div>
+                <div class="field"><label for="cursoNuevo">Curso</label><select id="cursoNuevo"></select></div>
+                <button type="button" class="primary" id="agregar">Agregar</button>
+            </div>
+            <div id="alumnosLista"></div>
+        </section>
+    </main>
+    <script src="script.js?v=5"></script>
+</body>
+</html>

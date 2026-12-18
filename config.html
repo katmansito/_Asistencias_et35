@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="es">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Configuración | ET35</title>
+    <link rel="icon" type="image/svg+xml" href="escudo-et35.svg">
+    <link rel="stylesheet" href="style.css?v=7">
+</head>
+<body>
+    <header class="school-header"><div class="header-inner">
+        <div class="school-mark" aria-label="Escuela Técnica N° 35"><img src="escudo-et35.svg" alt="Escudo de la Escuela Técnica N° 35"></div>
+        <div class="school-name"><p>Escuela Técnica N° 35 D.E. 18</p><h1>Ing. Eduardo Latzina</h1><span>Registro digital de asistencia</span></div>
+    </div></header>
+    <main>
+        <nav aria-label="Secciones">
+            <a class="nav-link" href="index.html"><span>01</span>Tomar asistencia</a>
+            <a class="nav-link" href="resumen.html"><span>02</span>Resumen</a>
+            <a class="nav-link" href="alumnos.html"><span>03</span>Alumnos</a>
+            <a class="nav-link on" href="config.html"><span>04</span>Configuración</a>
+        </nav>
+        <section id="config" class="tab box">
+            <h3>Configuración</h3>
+            <p class="small">T y R son fracciones de inasistencia. Se inician en 0,5 como ejemplo; confirmar con Dirección.</p>
+            <div class="row">
+                <div class="field"><label for="valorT">Valor de T (tarde)</label><input id="valorT" type="number" min="0" max="1" step=".25"></div>
+                <div class="field"><label for="valorR">Valor de R (retiro)</label><input id="valorR" type="number" min="0" max="1" step=".25"></div>
+                <button type="button" class="primary" id="guardarConfig">Guardar valores</button>
+            </div>
+            <p class="small">P = 0 · A = 1 · Las faltas justificadas no están implementadas en esta versión simple.</p>
+            <button type="button" id="reiniciar">Restablecer datos de ejemplo</button>
+        </section>
+    </main>
+    <script src="script.js?v=5"></script>
+</body>
+</html>
